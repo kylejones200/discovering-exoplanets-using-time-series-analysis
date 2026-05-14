@@ -1,7 +1,7 @@
 # Discovering Exoplanets Using Time Series Analysis
 
-**Published:** draft
-**Medium:** [https://medium.com/@kyle-t-jones/discovering-exoplanets-using-time-series-analysis-17b4f10d4e2e](https://medium.com/@kyle-t-jones/discovering-exoplanets-using-time-series-analysis-17b4f10d4e2e)
+Published: draft
+Medium: [https://medium.com/@kyle-t-jones/discovering-exoplanets-using-time-series-analysis-17b4f10d4e2e](https://medium.com/@kyle-t-jones/discovering-exoplanets-using-time-series-analysis-17b4f10d4e2e)
 
 ## About
 

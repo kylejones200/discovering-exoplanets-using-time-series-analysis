@@ -1,3 +1,7 @@
+---
+canonical_link: "https://medium.com/p/17b4f10d4e2e"
+---
+
 # Discovering Exoplanets Using Time Series Analysis In the vast expanse of space, thousands of exoplanets --- planets
 orbiting stars beyond our solar system --- have been discovered. One of the...
 
@@ -98,5 +102,3 @@ Through time series analysis, astronomers have:
 ### Conclusion 
 
 Exoplanet discovery shows that time series analysis can help solve cosmic mysteries. By examining fluctuations in light, we can infer the existence of worlds light-years away. This method expands our understanding of the universe and demonstrates how time series techniques can solve complex problems across domains.
-
-\ [View original.](https://medium.com/p/17b4f10d4e2e)

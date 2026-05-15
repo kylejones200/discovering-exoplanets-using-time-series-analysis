@@ -6,7 +6,6 @@ from data_io import read_csv
 from scipy.signal import find_peaks
 import logging
 import matplotlib.pyplot as plt
-import pandas as pd
 
 logger = logging.getLogger(__name__)
 logging.basicConfig(

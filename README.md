@@ -11,14 +11,7 @@ The most common technique for detecting exoplanets is called the transit method.
 
 1. [Depth of the Dip: Indicates the size of the planet relative to the star. A larger planet blocks more light, resulting in a deeper dip.] 2. [Duration of the Transit: Provides insights into the orbital speed and distance of the planet from its star.] 3. [Repetition of the Signal: Suggests the orbital period of the planet.]
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
